@@ -1,0 +1,9 @@
+{
+  "name": "ascii-art",
+  "version": "1.0.0",
+  "description": "Image to coloured ASCII art",
+  "main": "ascii.js",
+  "scripts": { "start": "node ascii.js" },
+  "engines": { "node": ">=20" },
+  "dependencies": { "sharp": "^0.33.5" }
+}
