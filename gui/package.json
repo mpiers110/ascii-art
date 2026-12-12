@@ -1,0 +1,7 @@
+{
+  "name": "ascii-art-gui",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": { "start": "qode gui.js" },
+  "dependencies": { "@nodegui/nodegui": "^0.74.2" }
+}
