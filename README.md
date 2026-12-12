@@ -10,7 +10,7 @@ Turn any image into coloured ASCII art in your terminal, or export it.
 ## Install
 
 ```powershell
-git clone https://github.com/YOUR-USERNAME/ascii-art.git
+git clone https://github.com/mpiers110/ascii-art.git
 cd ascii-art
 pnpm install
 ```
